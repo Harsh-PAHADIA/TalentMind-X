@@ -1,0 +1,18 @@
+# Large data files
+data/candidates.jsonl
+models/faiss_index/candidates.index
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+**/[Dd]ebug/
+**/[Rr]elease/
+
+# Python cache and environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
